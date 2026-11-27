@@ -136,18 +136,4 @@ pytest
 
 ---
 
-## Slik kjører du koden
 
-1. Åpne mappen i VS Code.
-2. Åpne terminalen (*Terminal → New Terminal*).
-3. **Gå inn i mappen til temaet først** – flere av programmene leser filer (som `drivstoff.txt`)
-   eller importerer andre filer, og finner dem bare hvis du står i riktig mappe:
-   ```bash
-   cd 03_filer_og_feilhandtering
-   python romskip_enkel.py
-   ```
-
-## Tips
-- Les koden **før** du kjører den – prøv å gjette hva som skrives ut.
-- Endre litt på koden og se hva som skjer. Du kan ikke ødelegge noe!
-- Får du en feilmelding? Les den nederste linjen først – der står det som oftest hva som er galt.
